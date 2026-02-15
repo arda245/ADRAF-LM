@@ -1,0 +1,60 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1a2040 0%, #0a0f1f 45%, #05070f 100%);
+  color: #eef2ff;
+  display: grid;
+  place-items: center;
+}
+
+.container {
+  width: min(90vw, 760px);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.04em;
+}
+
+.hint {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  color: #b8c3ff;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+canvas {
+  width: 100%;
+  border: 2px solid #8ea4ff;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #0f1530 0%, #060912 100%);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+}
+
+button {
+  margin-top: 1rem;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  background: #7a8fff;
+  color: #0a0f1f;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
