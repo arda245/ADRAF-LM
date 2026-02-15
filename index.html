@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yıldız Kaçış - Mini Web Oyun</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Yıldız Kaçış</h1>
+      <p class="hint">A / D veya ← / → ile hareket et. Gelen meteorları atlat!</p>
+      <section class="hud">
+        <span>Skor: <strong id="score">0</strong></span>
+        <span>Can: <strong id="lives">3</strong></span>
+      </section>
+      <canvas id="game" width="700" height="420" aria-label="oyun alanı"></canvas>
+      <button id="restart" hidden>Yeniden Başlat</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
